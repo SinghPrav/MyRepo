@@ -1,0 +1,10 @@
+
+f	java:S117"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(½“¿ÿ
+f	java:S117"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(…†ÓÃ
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(•‰–Éøÿÿÿÿ
+M
+java:S1854"7Remove this useless assignment to local variable "MAX".(Ş¾©ô
+M
+java:S1854"7Remove this useless assignment to local variable "MIN".(Èãªº
+@
+java:S1197"*Move the array designators [] to the type.(€İ

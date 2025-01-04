@@ -1,0 +1,19 @@
+
+o	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(¥ýð½
+k
+java:S1149"PReplace the synchronized class "Stack" by an unsynchronized one such as "Deque".(€–Ñ¶úÿÿÿÿ
+Q	java:S125"<This block of commented-out lines of code should be removed.(¹¡¯ì
+E	java:S106"+Replace this use of System.out by a logger.(þš‘Ýûÿÿÿÿ
+E	java:S106"+Replace this use of System.out by a logger.(£úà›ùÿÿÿÿ
+W
+java:S1075!"ARefactor your code to get this URI from a customizable parameter.(…Ö¿É
+E
+java:S1197&"*Move the array designators [] to the type.(‹î•üÿÿÿÿ
+@	java:S106("+Replace this use of System.out by a logger.(ÆÀûý
+@	java:S106*"+Replace this use of System.out by a logger.(ÆÀûý
+@	java:S106,"+Replace this use of System.out by a logger.(ÆÀûý
+@	java:S1069"+Replace this use of System.out by a logger.(Û‚öà
+@	java:S106<"+Replace this use of System.out by a logger.(º›ÂŒ
+E	java:S106?"+Replace this use of System.out by a logger.(ÿ…–Ëÿÿÿÿÿ
+P
+java:S1144 ":Remove this unused private "filesFromFolderRecurr" method.(«Ñîþ

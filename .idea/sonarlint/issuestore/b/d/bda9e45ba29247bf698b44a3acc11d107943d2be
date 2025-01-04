@@ -1,0 +1,11 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(á¦¨³şÿÿÿÿ8ŠÍË„´2
+m
+java:S1149"PReplace the synchronized class "Stack" by an unsynchronized one such as "Deque".(à‰‰8äı¼2
+c
+java:S1854"ARemove this useless assignment to local variable "balanceString".(ßö “øÿÿÿÿ8äı¼2
+T
+java:S1481"2Remove this unused "balanceString" local variable.(ßö “øÿÿÿÿ8äı¼2
+G	java:S106
+"+Replace this use of System.out by a logger.(ãîªô8Ç Ò„´2
+G	java:S106"+Replace this use of System.out by a logger.(®›ó·8È Ò„´2

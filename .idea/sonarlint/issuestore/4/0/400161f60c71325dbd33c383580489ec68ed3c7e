@@ -1,0 +1,22 @@
+
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(•‰–Éøÿÿÿÿ
+E
+java:S1197"*Move the array designators [] to the type.(¡şÏÖøÿÿÿÿ
+:
+java:S1659	"Declare "k" on a separate line.(‘‹¼­øÿÿÿÿ
+E
+java:S1197"*Move the array designators [] to the type.(£ôŠ üÿÿÿÿ
+E	java:S106
+"+Replace this use of System.out by a logger.(òÒëèûÿÿÿÿ
+@
+java:S1197"*Move the array designators [] to the type.(ÈËÚ‚
+V	java:S125-"<This block of commented-out lines of code should be removed.(î€üÿÿÿÿÿ
+E
+java:S1197."*Move the array designators [] to the type.(€Šıÿÿÿÿ
+:
+java:S1659/"Declare "i" on a separate line.(¬ïİıÿÿÿÿ
+V	java:S125:"<This block of commented-out lines of code should be removed.(î€üÿÿÿÿÿ
+E
+java:S1197;"*Move the array designators [] to the type.(˜¶¹íÿÿÿÿÿ
+9
+java:S2119="Save and re-use this "Random".(·åŞúÿÿÿÿ

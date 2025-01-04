@@ -1,0 +1,12 @@
+
+g
+java:S1104"RMake common a static final constant or non-public and provide accessors if needed.(ÿŠ¦$
+o	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(¡ÈÀå
+@
+java:S2387"+"common" is the name of a field in "ATest".(ÿŠ¦$
+E	java:S106"+Replace this use of System.out by a logger.(ÆİÂúÿÿÿÿ
+E	java:S106
+"+Replace this use of System.out by a logger.(Ò§Àğûÿÿÿÿ
+V	java:S125	"<This block of commented-out lines of code should be removed.(œÅ£æûÿÿÿÿ
+@	java:S106"+Replace this use of System.out by a logger.(Å¢¥«
+E	java:S106"+Replace this use of System.out by a logger.(õ‚‚½øÿÿÿÿ

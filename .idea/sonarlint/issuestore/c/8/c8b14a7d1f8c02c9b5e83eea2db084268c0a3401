@@ -1,0 +1,11 @@
+
+
+java:S1192"]Define a constant instead of duplicating this literal "*************************** " 3 times.(®ÚİÓşÿÿÿÿ8–ªÓ³2
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(’ìó¯ÿÿÿÿÿ8 šÒ³2
+G	java:S106"+Replace this use of System.out by a logger.(¦İ°8±šÒ³2
+L	java:S106"+Replace this use of System.out by a logger.(®ÚİÓşÿÿÿÿ8±šÒ³2
+L	java:S106"+Replace this use of System.out by a logger.(ğã¦şüÿÿÿÿ8²šÒ³2
+L	java:S106"+Replace this use of System.out by a logger.(®ÚİÓşÿÿÿÿ8³šÒ³2
+F	java:S106 "+Replace this use of System.out by a logger.(µËÕv8³šÒ³2
+L	java:S106!"+Replace this use of System.out by a logger.(®ÚİÓşÿÿÿÿ8¯ªÓ³2
+L	java:S106$"+Replace this use of System.out by a logger.(§˜”Ùüÿÿÿÿ8Œ˜Ô³2

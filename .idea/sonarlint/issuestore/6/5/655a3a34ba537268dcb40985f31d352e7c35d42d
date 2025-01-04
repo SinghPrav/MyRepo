@@ -1,0 +1,13 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(•‰–Éøÿÿÿÿ8—÷û‡²2
+G
+java:S1197"*Move the array designators [] to the type.(Ãšå¬8ä÷û‡²2
+]	java:S125	"<This block of commented-out lines of code should be removed.(Õ˜„ùúÿÿÿÿ8è÷û‡²2
+L
+java:S1197"*Move the array designators [] to the type.(èÐÖúÿÿÿÿ8ë÷û‡²2
+L	java:S106"+Replace this use of System.out by a logger.(ä÷÷ýÿÿÿÿ8ï÷û‡²2
+L
+java:S1197!"*Move the array designators [] to the type.(…Ìˆÿÿÿÿÿ8ï÷û‡²2
+G	java:S1061"+Replace this use of System.out by a logger.(¤áà©8ñ÷û‡²2
+\
+java:S1144":Remove this unused private "getMaxSubArraySumZero" method.(èÐÖúÿÿÿÿ8ò÷û‡²2

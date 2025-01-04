@@ -1,0 +1,28 @@
+
+g	java:S112"FDefine and throw a dedicated exception instead of using a generic one.(Ò‚Òéüÿÿÿÿ8ÉÙšù¬2
+g
+java:S1192"JDefine a constant instead of duplicating this literal "Is Done: " 4 times.(¤ÓËÈ8¼Í›ù¬2
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ÖÖşÿÿÿÿ8å©™ù¬2
+{
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(ä ¹€8ÕÙšù¬2
+G	java:S106"+Replace this use of System.out by a logger.(Í¼¼€8ˆœšù¬2
+G	java:S106"+Replace this use of System.out by a logger.(¤ÓËÈ8Œœšù¬2
+{
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾8Œœšù¬2
+L	java:S106"+Replace this use of System.out by a logger.(ÙÒè øÿÿÿÿ8œšù¬2
+{
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾8œšù¬2
+F	java:S106 "+Replace this use of System.out by a logger.(Ù¶Ç8œšù¬2
+G	java:S106""+Replace this use of System.out by a logger.(¤ÓËÈ8œšù¬2
+L	java:S106#"+Replace this use of System.out by a logger.(İîÈÓûÿÿÿÿ8’œšù¬2
+G	java:S106-"+Replace this use of System.out by a logger.(Ç•ñø8ßÍ›ù¬2
+G	java:S1060"+Replace this use of System.out by a logger.(¤ÓËÈ8ßÍ›ù¬2
+{
+java:S21424"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾8¡œ ù¬2
+L	java:S1063"+Replace this use of System.out by a logger.(ÿì·œÿÿÿÿÿ8àÍ›ù¬2
+L	java:S1065"+Replace this use of System.out by a logger.(ÙÒè øÿÿÿÿ8áÍ›ù¬2
+{
+java:S2142:"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾8¢œ ù¬2
+F	java:S106;"+Replace this use of System.out by a logger.(Ù¶Ç8áÍ›ù¬2
+G	java:S106="+Replace this use of System.out by a logger.(¤ÓËÈ8‘¤ù¬2
+L	java:S106>"+Replace this use of System.out by a logger.(İîÈÓûÿÿÿÿ8ÿ‚¨ù¬2

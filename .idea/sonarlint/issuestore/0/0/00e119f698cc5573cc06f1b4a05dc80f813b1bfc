@@ -1,0 +1,22 @@
+
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(§³Çüÿÿÿÿ
+t
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾
+J
+java:S1611"/Remove the parentheses around the "a" parameter(¿ÆÊáıÿÿÿÿ
+E	java:S106"+Replace this use of System.out by a logger.(¿ÆÊáıÿÿÿÿ
+>	java:S108")Either remove or fill this block of code.(”ı¾
+t
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾
+E
+java:S1611"/Remove the parentheses around the "a" parameter(ä¤Ï¿
+@	java:S106"+Replace this use of System.out by a logger.(ä¤Ï¿
+>	java:S108")Either remove or fill this block of code.(”ı¾
+t
+java:S2142""^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾
+E
+java:S1611!"/Remove the parentheses around the "a" parameter(¤­¯ì
+@	java:S106!"+Replace this use of System.out by a logger.(¤­¯ì
+>	java:S108"")Either remove or fill this block of code.(”ı¾
+t
+java:S2142-"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(ä ¹€

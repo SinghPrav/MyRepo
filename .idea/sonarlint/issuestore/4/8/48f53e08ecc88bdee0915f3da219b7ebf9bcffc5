@@ -1,0 +1,13 @@
+
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(•‰–Éøÿÿÿÿ
+}
+java:S4165"bRemove this useless assignment; "nums" already holds the assigned value along all execution paths.(øœòöıÿÿÿÿ
+@
+java:S1197"*Move the array designators [] to the type.(ÅÌáò
+?	java:S106
+"+Replace this use of System.out by a logger.(¥ï‹Y
+@
+java:S1197"*Move the array designators [] to the type.(ı˜ãî
+E	java:S106""+Replace this use of System.out by a logger.(ğÔ¼ñıÿÿÿÿ
+n
+java:S3012/"YUse "Arrays.copyOf", "Arrays.asList", "Collections.addAll" or "System.arraycopy" instead.(‰èm

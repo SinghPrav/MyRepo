@@ -1,0 +1,7 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(èè£ úÿÿÿÿ8ùà»2
+Y
+java:S1854"7Remove this useless assignment to local variable "ans".(…¨½ ûÿÿÿÿ8 à»2
+D
+java:S1659""Declare "high" on a separate line.(Îï«Šûÿÿÿÿ8¡à»2
+L	java:S1061"+Replace this use of System.out by a logger.(è†¸”ÿÿÿÿÿ8¥à»2

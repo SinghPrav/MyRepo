@@ -1,0 +1,12 @@
+
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(‚˜‘“úÿÿÿÿ
+{
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾8‚©ÄÈª2
+L	java:S106"+Replace this use of System.out by a logger.(ÜŒÉıÿÿÿÿ8ƒ©ÄÈª2
+E	java:S108")Either remove or fill this block of code.(”ı¾8„©ÄÈª2
+L	java:S106"+Replace this use of System.out by a logger.(—°Óñúÿÿÿÿ8„©ÄÈª2
+G	java:S106"+Replace this use of System.out by a logger.(×°¤İ8…©ÄÈª2
+E	java:S108")Either remove or fill this block of code.(”ı¾8…©ÄÈª2
+L	java:S106#"+Replace this use of System.out by a logger.(“¨Ûóúÿÿÿÿ8†©ÄÈª2
+Q
+java:S1068"/Remove this unused "isAvailable" private field.(‰§·Šşÿÿÿÿ8‡©ÄÈª2

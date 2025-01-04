@@ -1,0 +1,8 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(’ìó¯ÿÿÿÿÿ8ì…éš³2
+m
+java:S3655"PCall "Optional#isPresent()" or "!Optional#isEmpty()" before accessing the value.(™øÕ8¤—ëš³2
+C
+java:S1905"&Remove this unnecessary cast to "int".(âßŞº8œëìš³2
+G	java:S106"+Replace this use of System.out by a logger.(©²Š8ò…éš³2
+L	java:S106"+Replace this use of System.out by a logger.(õÓ°ùÿÿÿÿ8ëìš³2

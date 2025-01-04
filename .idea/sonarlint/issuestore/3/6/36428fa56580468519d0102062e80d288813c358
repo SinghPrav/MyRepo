@@ -1,0 +1,8 @@
+
+m
+java:S1104"RMake common a static final constant or non-public and provide accessors if needed.(Å•§·øÿÿÿÿ
+o	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(¡ÈÀå
+@	java:S106"+Replace this use of System.out by a logger.(‹ÈŒ—
+E	java:S106	"+Replace this use of System.out by a logger.(Ôòð‰ùÿÿÿÿ
+@	java:S106"+Replace this use of System.out by a logger.(Œº÷™
+E	java:S106"+Replace this use of System.out by a logger.(«ŽÎ˜üÿÿÿÿ

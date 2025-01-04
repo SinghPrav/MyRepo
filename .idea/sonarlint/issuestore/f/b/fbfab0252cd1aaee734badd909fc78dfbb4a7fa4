@@ -1,0 +1,12 @@
+
+a	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(ˆõ§4
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(•‰–Éøÿÿÿÿ
+@	java:S106"+Replace this use of System.out by a logger.(è¦à÷
+X
+java:S1659
+"BDeclare "first" and all following declarations on a separate line.(©Ë‹›
+@
+java:S1197$"*Move the array designators [] to the type.(·áì
+=
+java:S1659%""Declare "left" on a separate line.(ªì‹ãşÿÿÿÿ
+E	java:S106*"+Replace this use of System.out by a logger.(ÜÇçˆÿÿÿÿÿ

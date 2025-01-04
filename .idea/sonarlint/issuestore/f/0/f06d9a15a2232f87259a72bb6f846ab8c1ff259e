@@ -1,0 +1,16 @@
+
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(œƒĞ”øÿÿÿÿ
+t
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾
+E	java:S106"+Replace this use of System.out by a logger.(©¬ÿ„ùÿÿÿÿ
+>	java:S108")Either remove or fill this block of code.(”ı¾
+E	java:S106"+Replace this use of System.out by a logger.(„µ„…úÿÿÿÿ
+K
+java:S2446"0"notify" may not wake up the appropriate thread.(óÄ£¶øÿÿÿÿ
+E	java:S106"+Replace this use of System.out by a logger.(îë®ªıÿÿÿÿ
+t
+java:S2142""^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾
+>	java:S108"")Either remove or fill this block of code.(”ı¾
+E	java:S106&"+Replace this use of System.out by a logger.(¯Ìî÷şÿÿÿÿ
+K
+java:S2446'"0"notify" may not wake up the appropriate thread.(óÄ£¶øÿÿÿÿ

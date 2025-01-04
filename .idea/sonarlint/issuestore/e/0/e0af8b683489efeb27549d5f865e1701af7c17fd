@@ -1,0 +1,15 @@
+
+b
+java:S2184"ECast one of the operands of this subtraction operation to a "double".(¬²Ã­8şÙ…½2
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(èè£ úÿÿÿÿ8ÿÙ…½2
+X	java:S125"<This block of commented-out lines of code should be removed.(³ü¶‘8•Ú…½2
+L
+java:S1197
+"*Move the array designators [] to the type.(î›¿’ÿÿÿÿÿ8•Ú…½2
+G	java:S106"+Replace this use of System.out by a logger.(°Óøú8–Ú…½2
+L
+java:S1197"*Move the array designators [] to the type.(ÎĞßıÿÿÿÿ8™Ú…½2
+L
+java:S1197"*Move the array designators [] to the type.(Ê÷·Üøÿÿÿÿ8šÚ…½2
+F
+java:S1905")Remove this unnecessary cast to "double".(üš£¨8œÚ…½2

@@ -1,0 +1,18 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(’ìó¯ÿÿÿÿÿ8‘³ò™³2
+`
+java:S1612">Replace this lambda with method reference 'Emp::getFirstName'.(¶ú½Ùüÿÿÿÿ8¢³ò™³2
+G	java:S106"+Replace this use of System.out by a logger.(—¢·ð8¥³ò™³2
+`
+java:S1612">Replace this lambda with method reference 'Emp::getFirstName'.(¶ú½Ùüÿÿÿÿ8¦³ò™³2
+L	java:S106"+Replace this use of System.out by a logger.(à¢§žúÿÿÿÿ8§³ò™³2
+W
+java:S1612"":Replace this lambda with method reference 'Entry::getKey'.(©Ï™È8¨³ò™³2
+G	java:S106#"+Replace this use of System.out by a logger.(‰ñÔØ8¨³ò™³2
+`
+java:S1612)">Replace this lambda with method reference 'Emp::getFirstName'.(¶ú½Ùüÿÿÿÿ8©³ò™³2
+G	java:S106."+Replace this use of System.out by a logger.(’Ë§ª8©³ò™³2
+`
+java:S16124">Replace this lambda with method reference 'Emp::getFirstName'.(¶ú½Ùüÿÿÿÿ8Ø°þš³2
+L	java:S1067"+Replace this use of System.out by a logger.(­¸ÜÐûÿÿÿÿ8§‹ÿš³2
+L	java:S106="+Replace this use of System.out by a logger.(¬ÄÐ•úÿÿÿÿ8Âú‡›³2

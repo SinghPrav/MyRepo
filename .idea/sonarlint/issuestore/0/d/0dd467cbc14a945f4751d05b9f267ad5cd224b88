@@ -1,0 +1,6 @@
+
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(¯¾È¨ÿÿÿÿÿ
+]
+java:S22591"BA "NullPointerException" could be thrown; "slow" is nullable here.(œÞ‰âüÿÿÿÿ
+E	java:S106M"+Replace this use of System.out by a logger.(Èæ™äÿÿÿÿÿ
+E	java:S106P"+Replace this use of System.out by a logger.(ªÓ¼áþÿÿÿÿ

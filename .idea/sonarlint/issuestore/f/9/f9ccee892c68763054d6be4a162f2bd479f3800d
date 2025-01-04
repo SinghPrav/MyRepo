@@ -1,0 +1,10 @@
+
+o	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Ì×¸Ì
+G
+java:S1602",Remove useless curly braces around statement(°£öúÿÿÿÿ
+g
+java:S1612"EReplace this lambda with method reference 'sharedResource1::produce'.(°£öúÿÿÿÿ8Õ€ÉÈª2
+G
+java:S1602",Remove useless curly braces around statement(­œêœüÿÿÿÿ
+g
+java:S1612"EReplace this lambda with method reference 'sharedResource1::consume'.(­œêœüÿÿÿÿ8×€ÉÈª2

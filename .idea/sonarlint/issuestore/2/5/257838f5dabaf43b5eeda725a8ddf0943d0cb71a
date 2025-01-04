@@ -1,0 +1,45 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(•‰–Éøÿÿÿÿ8òüëä±2
+R
+java:S1854	"5Remove this useless assignment to local variable "b".(‡ü‚8øÊ¬˜´2
+W
+java:S1854"5Remove this useless assignment to local variable "a".(ˆ„ÂÚıÿÿÿÿ8ùÊ¬˜´2
+L
+java:S1197"*Move the array designators [] to the type.(ˆ„ÂÚıÿÿÿÿ8ãşëä±2
+H
+java:S1481"&Remove this unused "a" local variable.(ˆ„ÂÚıÿÿÿÿ8ŒË¬˜´2
+G
+java:S1197	"*Move the array designators [] to the type.(‡ü‚8ãşëä±2
+C
+java:S1481	"&Remove this unused "b" local variable.(‡ü‚8Ë¬˜´2
+G
+java:S1197"*Move the array designators [] to the type.(ü†øß8äşëä±2
+X	java:S125
+"<This block of commented-out lines of code should be removed.(„Ù¬ò8äşëä±2
+L
+java:S1197"*Move the array designators [] to the type.(ÿõÌåıÿÿÿÿ8äşëä±2
+L
+java:S1197"*Move the array designators [] to the type.(ˆİ°úûÿÿÿÿ8äşëä±2
+L
+java:S1197"*Move the array designators [] to the type.(ËÒµÏşÿÿÿÿ8æşëä±2
+L
+java:S1197"*Move the array designators [] to the type.(ËÒµÏşÿÿÿÿ8æşëä±2
+L
+java:S1197"*Move the array designators [] to the type.(ËÒµÏşÿÿÿÿ8æşëä±2
+`
+java:S1659">Declare "j" and all following declarations on a separate line.(ãäÚ‘üÿÿÿÿ8éşëä±2
+G	java:S106"+Replace this use of System.out by a logger.(ÜËîÖ8Ø¨ìä±2
+L
+java:S1197/"*Move the array designators [] to the type.(àÅË·şÿÿÿÿ8êşëä±2
+L
+java:S1197/"*Move the array designators [] to the type.(àÅË·şÿÿÿÿ8ëşëä±2
+H
+java:S1602:",Remove useless curly braces around statement(ÇŠÕ]8ğşëä±2
+G	java:S106;"+Replace this use of System.out by a logger.(²ı·²8™Æîä±2
+G
+java:S1197@"*Move the array designators [] to the type.(ãæ¼8óşëä±2
+G
+java:S1197@"*Move the array designators [] to the type.(ãæ¼8óşëä±2
+H
+java:S1602K",Remove useless curly braces around statement(ÇŠÕ]8õşëä±2
+G	java:S106L"+Replace this use of System.out by a logger.(²ı·²8Üºˆå±2

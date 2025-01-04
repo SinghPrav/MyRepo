@@ -1,0 +1,8 @@
+
+E
+java:S1066"/Merge this if statement with the enclosing one.(ıÅ¡Á
+E
+java:S10668"/Merge this if statement with the enclosing one.(ıÅ¡Á
+o	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(—‘š
+E	java:S106"+Replace this use of System.out by a logger.(ÌÌ¹Æøÿÿÿÿ
+V	java:S125	"<This block of commented-out lines of code should be removed.(±´úŞúÿÿÿÿ

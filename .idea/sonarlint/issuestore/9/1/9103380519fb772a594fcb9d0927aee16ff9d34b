@@ -1,0 +1,9 @@
+
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(œƒĞ”øÿÿÿÿ
+O
+java:S1854"9Remove this useless assignment to local variable "items".(’ÀÌÂ
+@
+java:S1481"*Remove this unused "items" local variable.(’ÀÌÂ
+E	java:S106
+"+Replace this use of System.out by a logger.(„ïªóşÿÿÿÿ
+E	java:S106"+Replace this use of System.out by a logger.(Âî¿ßøÿÿÿÿ
