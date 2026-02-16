@@ -1,6 +1,12 @@
 package Prepration.JAVA.threading.threadpool;
 
 
+import java.util.concurrent.ArrayBlockingQueue;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
+
+import static java.util.concurrent.Executors.defaultThreadFactory;
+
 public class CompletableFutureTest {
     public static void main(String[] args) {
         completableFurureTask();
@@ -8,9 +14,9 @@ public class CompletableFutureTest {
     }
 
     static void completableFurureTask() {
-        java.util.concurrent.ThreadPoolExecutor threadPoolExecutor = new java.util.concurrent.ThreadPoolExecutor(2, 4, 10,
-                java.util.concurrent.TimeUnit.MINUTES, new java.util.concurrent.ArrayBlockingQueue<>(2), java.util.concurrent.Executors.defaultThreadFactory(),
-                new java.util.concurrent.ThreadPoolExecutor.AbortPolicy());
+        ThreadPoolExecutor threadPoolExecutor = new ThreadPoolExecutor(2, 4, 10,
+                TimeUnit.MINUTES, new ArrayBlockingQueue<>(2), defaultThreadFactory(),
+                new ThreadPoolExecutor.AbortPolicy());
         java.util.concurrent.CompletableFuture<String> futureobj = java.util.concurrent.CompletableFuture.supplyAsync(() -> {
             return "Task completed";
         }, threadPoolExecutor);

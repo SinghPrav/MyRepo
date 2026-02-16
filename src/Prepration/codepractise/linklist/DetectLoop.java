@@ -1,5 +1,6 @@
 package Prepration.codepractise.linklist;
-
+//https://www.youtube.com/watch?v=2Kd0KKmmHFc
+// Detect loop in linked list using Floyd’s Cycle Detection Algorithm (Tortoise and Hare Algorithm)
 public class DetectLoop {
     Node head;
 

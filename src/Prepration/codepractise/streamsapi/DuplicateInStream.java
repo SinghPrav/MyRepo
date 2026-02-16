@@ -1,6 +1,7 @@
 package Prepration.codepractise.streamsapi;
 
 import java.util.*;
+import java.util.function.Function;
 import java.util.stream.*;
 
 public class DuplicateInStream {
@@ -20,6 +21,16 @@ public class DuplicateInStream {
                 .filter(nm-> !unique.add(nm))
                 .collect(Collectors.toSet());
         System.out.println("Set: "+ duplicates);
+
+        int [] nums = {2,3,4,5,6,3,2};
+        //Unique and duplicates
+        List<Integer> list=Arrays.stream(nums).boxed().collect(Collectors.toList());
+        Set<Integer> duplicatess=list.stream()
+                .collect(Collectors.groupingBy(Function.identity(), Collectors.counting())).entrySet().stream()
+                .filter(entry->entry.getValue()>1)
+                .map(Map.Entry::getKey)
+                .collect(Collectors.toSet());
+        System.out.println("--------"+duplicatess);
     }
     static void byGrouping(List<Emp> customeList){
         List<String> names = customeList.stream().
@@ -28,11 +39,11 @@ public class DuplicateInStream {
         Map<String, Long> duplicates = names.stream()
                 .collect(Collectors.groupingBy(java.util.function.Function.identity(),
                         Collectors.counting()));
-        System.out.println("Grouping: "+ duplicates);
+        System.out.println("Grouping:----- "+ duplicates);
 
        Set<String> mapOFKeys= duplicates.entrySet().stream().filter(entry-> entry.getValue()>1)
                 .map(entry-> entry.getKey()).collect(Collectors.toSet());
-        System.out.println("Entry set: "+ mapOFKeys);
+        System.out.println("Entry set:-------- "+ mapOFKeys);
 
     }
 

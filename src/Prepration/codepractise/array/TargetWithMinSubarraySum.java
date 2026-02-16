@@ -1,5 +1,5 @@
 package Prepration.codepractise.array;
-
+// Get the minimum length of subarray whose sum is greater than or equal to target
 public class TargetWithMinSubarraySum {
 
     public static void main(String[] args) {

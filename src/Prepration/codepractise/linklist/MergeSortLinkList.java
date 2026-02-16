@@ -33,16 +33,15 @@ public class MergeSortLinkList {
         return merge(head, second);
     }
     static Node split(Node head) {
-        Node fast = head;
+
+        Node fast = head.next;  // Start fast one step ahead
         Node slow = head;
 
         // Move fast pointer two steps and slow pointer
         // one step until fast reaches the end
         while (fast != null && fast.next != null) {
+            slow = slow.next;
             fast = fast.next.next;
-            if (fast != null) {
-                slow = slow.next;
-            }
         }
 
         // Split the list into two halves

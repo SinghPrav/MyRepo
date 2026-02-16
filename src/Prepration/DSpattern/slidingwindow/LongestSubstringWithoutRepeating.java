@@ -1,4 +1,4 @@
-package Prepration.codepractise.array;
+package Prepration.DSpattern.slidingwindow;
 
 import java.util.HashMap;
 import java.util.HashSet;
@@ -7,7 +7,7 @@ import java.util.Set;
 
 public class LongestSubstringWithoutRepeating {
     public static void main(String[] args) {
-        String s = "geeksforgeeks";
+        String s = "tmmkshortmmps";
         System.out.println("Brute:--> "+bruteLongestUniqueSubstr(s));
         System.out.println("Optimised:--> "+lengthOfLongestSubstring(s));
     }

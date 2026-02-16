@@ -7,7 +7,7 @@ import java.util.Set;
 public class LongestConsucutiveSubsequence {
     // The consecutive numbers here are 1, 2, 3, 4, 5, 6. These 6 numbers form the longest consecutive subsquence.
     public static void main(String[] args) {
-        int a[] = {2, 6, 1, 9, 4, 5, 3};
+        int a[] = {2, 7, 1, 9, 4, 5, 3};
         largestWithSort(a);
         System.out.println("*************************");
         largest(a);

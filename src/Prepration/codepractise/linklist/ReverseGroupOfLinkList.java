@@ -1,5 +1,7 @@
 package Prepration.codepractise.linklist;
 
+// Reverse nodes of a linked list in groups of size k.
+// If the number of nodes is not a multiple of k then left-out nodes in the end should remain as it is.
 public class ReverseGroupOfLinkList {
     public static void main(String[] args) {
 
@@ -12,54 +14,60 @@ public class ReverseGroupOfLinkList {
         head.next.next.next.next = new Node(5);
         head.next.next.next.next.next = new Node(6);
         head.next.next.next.next.next.next = new Node(7);
+        head.next.next.next.next.next.next.next = new Node(8);
 
         head = reverseKGroup(head, 3);
         printList(head);
     }
 
-    static Node reverseKGroup(Node head, int k) {
-        if (head == null) {
-            return head;
-        }
-
+    static Node kthNode(Node head, int k) {
         Node curr = head;
-        Node newHead = null;
-        Node tail = null;
-
-        while (curr != null) {
-            Node groupHead = curr;
-            Node prev = null;
-            Node nextNode = null;
-            int count = 0;
-
-            // Reverse the nodes in the current group
-            while (curr != null && count < k) {
-                nextNode = curr.next;
-                curr.next = prev;
-                prev = curr;
-                curr = nextNode;
-                count++;
-            }
-
-            // If newHead is null, set it to the
-            // last node of the first group
-            if (newHead == null) {
-                newHead = prev;
-            }
-
-            // Connect the previous group to the
-            // current reversed group
-            if (tail != null) {
-                tail.next = prev;
-            }
-
-            // Move tail to the end of the
-            // reversed group
-            tail = groupHead;
+        while(curr!= null && k > 1) {
+            curr = curr.next;
+            k--;
         }
-
-        return newHead;
+        return curr;
     }
+
+    static Node reverseKGroup(Node head, int k) {
+            if (head == null || k <= 1) {
+                return head;
+            }
+
+            // Dummy node to simplify edge cases
+            Node dummy = new Node(0);
+            dummy.next = head;
+            Node prevGroup = dummy;
+
+            while (true) {
+                Node kthNode = kthNode(prevGroup.next, k);
+
+                // If we don't have k nodes left, we're done
+                if (kthNode == null) {
+                    break;
+                }
+
+                // Save the start of next group
+                Node nextGroup = kthNode.next;
+
+                // Reverse current group
+                Node prev = nextGroup;
+                Node curr = prevGroup.next;
+
+                while (curr != nextGroup) {
+                    Node next = curr.next;
+                    curr.next = prev;
+                    prev = curr;
+                    curr = next;
+                }
+
+                // Connect with previous group
+                Node temp = prevGroup.next;
+                prevGroup.next = kthNode;
+                prevGroup = temp;
+            }
+            return dummy.next;
+        }
 
     static void printList(Node head) {
         Node curr = head;

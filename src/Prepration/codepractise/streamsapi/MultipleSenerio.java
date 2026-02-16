@@ -61,5 +61,7 @@ public class MultipleSenerio {
         String [] st = {"Apple","Banana", "Avocado","Orange"};
         int lengthOfSt = Arrays.stream(st).mapToInt(i-> i.length()).max().getAsInt();
         System.out.println("Max :"+ lengthOfSt);
+
+
     }
 }

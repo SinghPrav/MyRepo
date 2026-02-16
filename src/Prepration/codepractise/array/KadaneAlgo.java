@@ -1,5 +1,5 @@
 package Prepration.codepractise.array;
-
+// Find the maximum sum of sub array using Kadane's algorithm
 public class KadaneAlgo {
     public static void main(String[] args) {
 

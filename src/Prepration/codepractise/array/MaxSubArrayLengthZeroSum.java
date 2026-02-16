@@ -6,7 +6,7 @@ import java.util.Map;
 public class MaxSubArrayLengthZeroSum {
     public static void main(String[] args) {
         int a[] = {2, 3, -8, 7, -1, 2, 3};
-    //    getMaxSubArraySumZero(a);
+        getMaxSubArraySumZero(a);
         subArrayExists(a);
     }
     private static void getMaxSubArraySumZero(int a[]){

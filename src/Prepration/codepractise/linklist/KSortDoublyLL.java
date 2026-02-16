@@ -1,7 +1,10 @@
 package Prepration.codepractise.linklist;
 
 import java.util.PriorityQueue;
-
+// K-sort a doubly linked list. Given a doubly linked list of size n where every node
+// is at most k away from its target position, i.e.,
+// a node at index i in the sorted order will be present in the range [i-k, i+k] in the given list.
+// Sort the given doubly linked list and return the head of the sorted list.
 public class KSortDoublyLL {
     public static void main(String[] args) {
         Node head = new Node(3);
@@ -19,44 +22,45 @@ public class KSortDoublyLL {
     }
 
 
-    static Node sortDoublyLL(Node head, int k) {
+static Node sortDoublyLL(Node head, int k) {
         if (head == null) {
             return head;
         }
-        PriorityQueue<Node> pq = new PriorityQueue<>(new NodeComparator());
-        Node newHead = null, last = null;
-        for (int i = 0; head != null && i <= k; i++) {
-            pq.add(head);
-            head = head.next;
+
+        PriorityQueue<Node> pq = new PriorityQueue<>((a, b) -> a.data - b.data);
+        Node dummy = new Node(0);  // Dummy node to simplify logic
+        Node last = dummy;
+        Node curr = head;
+
+        // Add first k+1 elements to the priority queue
+        for (int i = 0; curr != null && i <= k; i++) {
+            pq.offer(curr);
+            curr = curr.next;
         }
+
+        // Process remaining elements
         while (!pq.isEmpty()) {
+            Node minNode = pq.poll();
 
-            if (newHead == null) {
-                newHead = pq.poll();
-                newHead.prev = null;
+            // Connect to result list
+            last.next = minNode;
+            minNode.prev = last;
+            last = minNode;
 
-                // 'last' points to the last node
-                // of the result sorted list so far
-                last = newHead;
-            } else {
-                last.next = pq.poll();
-                last.next.prev = last;
-                last = last.next;
-            }
-
-            // if there are more nodes left in
-            // the input list
-            if (head != null) {
-                pq.add(head);
-                head = head.next;
+            // Add next element from input list if available
+            if (curr != null) {
+                pq.offer(curr);
+                curr = curr.next;
             }
         }
 
-        // making 'next' of last node point to NULL
+        // Clean up connections
         last.next = null;
+        if (dummy.next != null) {
+            dummy.next.prev = null;
+        }
 
-        // new head of the required sorted DLL
-        return newHead;
+        return dummy.next;
     }
 
     static void printList(Node curr) {

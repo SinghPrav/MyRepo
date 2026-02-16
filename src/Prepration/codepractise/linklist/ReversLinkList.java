@@ -13,10 +13,12 @@ public class ReversLinkList {
             push(arr1[i]);
 
         printList();
-        System.out.println();
+        System.out.println("Reversed Iterative linked list:");
         reverseList();
-        // reverseLinkList(head);
-
+        printList();
+        System.out.println("Reversed Recursion linked list:");
+        head = reverseLinkListByRecursion(head);
+        printList();
     }
 
     static Node head;
@@ -49,28 +51,30 @@ public class ReversLinkList {
         }
     }
 
-    static void reverseList() {
-        Node prev = null;
-        Node frontNode;
-        Node currNode = head;
-        //  prev= curr Z cur= next;
-        while (currNode != null) {
-            frontNode = currNode.next;
-            currNode.next = prev;
-            prev = currNode;
-            currNode = frontNode;
-        }
-        head = prev;
-        printList();
-        System.out.println();
-    }
+    static Node reverseList() {
+            Node prev = null;
+            Node current = head;
 
-    static void reverseLinkList(Node node) {
-        if (node == null) {
-            return;
+            while (current != null) {
+                Node front = current.next;
+                current.next = prev;
+                prev = current;
+                current = front;
+            }
+
+            head = prev;
+            return head;
         }
-        reverseLinkList(node.next);
-        System.out.print(node.data + "->");
+
+    static Node reverseLinkListByRecursion(Node head) {
+        if (head == null || head.next == null) {
+            return head;
+        }
+        Node newHead = reverseLinkListByRecursion(head.next);
+        Node front = head.next;
+        front.next = head;
+        head.next = null;
+        return newHead;
     }
 
 

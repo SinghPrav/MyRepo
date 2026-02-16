@@ -8,7 +8,7 @@ import java.util.*;
 import static java.util.Arrays.stream;
 public class TripletSumZeroAndTarget {
     public static void main(String[] args) {
-       // performTripletSumZero();
+        performTripletSumZero();
         performTripletSumTarget();
     }
 
